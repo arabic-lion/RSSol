@@ -1,0 +1,161 @@
+{
+ "code": 128,
+ "version": "0.62.2",
+ "apk": "RSSol.apk",
+ "sha256": "d09772632da788ee7f5725dd37a0fd01267029d5cd372381271acb044ec22e72",
+ "size": 45036250,
+ "releases": [
+  {
+   "code": 128,
+   "version": "0.62.2",
+   "date": "2026-12-09",
+   "en": [
+    "The news tab shows when each story was published (minutes or hours ago, or the time).",
+    "Double-tap a story in the news tab to like it (a thumbs-up pops up).",
+    "The daily puzzle now makes you think and is set in your interests; history questions only ask about well-known dates.",
+    "The AMOLED option is hidden in the Glass style (glass needs its own background)."
+   ],
+   "ar": [
+    "تبويب الأخبار صار يبين وقت كل خبر (قبل كم دقيقة أو ساعة، أو الساعة).",
+    "تقدر تعجب بالخبر بضغطتين عليه في تبويب الأخبار، ويطلع إبهام صغير.",
+    "لغز اليوم صار يحتاج تفكير ومن اهتماماتك، وأسئلة التاريخ ما تسأل إلا عن تواريخ مشهورة.",
+    "خيار AMOLED انشال من طراز الزجاج (الزجاج يحتاج خلفيته)."
+   ]
+  },
+  {
+   "code": 127,
+   "version": "0.62.1",
+   "date": "2026-12-09",
+   "en": [
+    "Hiding women in photos now covers her whole body, following her actual outline (an on-phone model finds the person), with smooth edges instead of a generic figure.",
+    "The cover is the photo itself heavily blurred under the style's colour, with a thin edge and a small mark (Sadu diamond or Najdi shurfa) instead of a busy pattern."
+   ],
+   "ar": [
+    "إخفاء النساء في الصور صار يغطي جسمها كامل على شكلها الحقيقي (نموذج على الجوال يحدد الشخص)، بحواف ناعمة بدل الخيال الجاهز.",
+    "الطبقة صارت الصورة نفسها مغبشة بقوة تحت لون الطراز، بحافة رفيعة وعلامة صغيرة (معيّن سدو أو شُرفة نجدية) بدل النقش المزحوم."
+   ]
+  },
+  {
+   "code": 126,
+   "version": "0.62.0",
+   "date": "2026-12-08",
+   "en": [
+    "Glass style (experimental): a sky that changes with the time of day, glass cards and a floating tab bar. Settings › Appearance › Style.",
+    "Updates install by themselves now (you can turn this off in Settings › About).",
+    "New option: get test builds before everyone (Settings › About)."
+   ],
+   "ar": [
+    "طراز الزجاج (تجريبي): سما تتغير مع وقت اليوم، وبطاقات زجاج، وشريط تبويبات عائم. الإعدادات ← المظهر ← الطراز.",
+    "التحديثات صارت تتركب لحالها (تقدر تطفيها من الإعدادات ← عن التطبيق).",
+    "خيار جديد: استقبل النسخ التجريبية قبل الكل (الإعدادات ← عن التطبيق)."
+   ]
+  },
+  {
+   "code": 125,
+   "version": "0.62.0-glass1",
+   "date": "2026-12-03",
+   "en": [
+    "Test build: new Glass style (Settings › Appearance › Style): a sky that changes with the time of day, glass cards and a floating tab bar."
+   ],
+   "ar": [
+    "نسخة تجريبية: طراز الزجاج الجديد (الإعدادات ← المظهر ← الطراز): سما تتغير مع وقت اليوم، وبطاقات زجاج، وشريط تبويبات عائم."
+   ]
+  },
+  {
+   "code": 124,
+   "version": "0.61.5",
+   "date": "2026-12-01",
+   "en": [
+    "Reels: the blurred background behind wide photos now matches the shared image: smoother, with a longer fade from the photo."
+   ],
+   "ar": [
+    "الريلز: الخلفية المغبشة خلف الصور العرضية صارت مثل صورة المشاركة: أنعم، والصورة تذوب فيها بتدرج أطول."
+   ]
+  },
+  {
+   "code": 123,
+   "version": "0.61.4",
+   "date": "2026-12-01",
+   "en": [
+    "Reels: a strip of the next story's photo no longer shows at the bottom of the screen."
+   ],
+   "ar": [
+    "الريلز: ما عاد يطلع شريط من صورة الخبر اللي بعده تحت الشاشة."
+   ]
+  },
+  {
+   "code": 122,
+   "version": "0.61.3",
+   "date": "2026-12-01",
+   "en": [
+    "Hidden women in photos are now covered by a solid layer shaped like her, styled to match the look: Sadu weave, Najdi crenellations, or plain grey grain in Material. The rest of the photo stays clear."
+   ],
+   "ar": [
+    "إخفاء النساء في الصور صار طبقة مصمتة على شكل المرأة، تتلون حسب الطراز: نسيج السدو، أو شُرَف نجدية، أو رمادي محبب في ماتيريال. وباقي الصورة يبين واضح."
+   ]
+  },
+  {
+   "code": 121,
+   "version": "0.61.2",
+   "date": "2026-12-01",
+   "en": [
+    "Hiding women's photos now blurs only where the woman is, so the rest of the photo stays. When the app can't tell who is in a photo, it blurs the faces instead of the whole picture.",
+    "Shared story images look like reels: a wide photo sits whole at the top, with a light blur of it behind the text.",
+    "Reels: a lighter, cleaner blur behind wide photos.",
+    "On-device summaries are always short and skip the extra questions and tags, so each story is written much faster.",
+    "Sadu: pressing a switch or option no longer shows a square shadow around it."
+   ],
+   "ar": [
+    "إخفاء صور النساء صار يغبّش مكان المرأة بس، وباقي الصورة يبين. ولما ما يقدر التطبيق يعرف مين في الصورة، يغبّش الوجوه بدل الصورة كاملة.",
+    "صورة المشاركة صارت مثل الريلز: الصورة العرضية كاملة فوق، وخلف النص نسخة منها مغبشة خفيف.",
+    "الريلز: تغبيش أخف وأنظف خلف الصور العرضية.",
+    "التلخيص داخل الجوال صار مختصر دايم وبدون الأسئلة والوسوم الزايدة، فكل خبر يخلص أسرع بوايد.",
+    "السدو: الضغط على المفتاح أو الاختيار ما عاد يطلّع ظل مربع حوله."
+   ]
+  },
+  {
+   "code": 120,
+   "version": "0.61.1",
+   "date": "2026-12-01",
+   "en": [
+    "Sadu pull-to-refresh: a woven diamond that fills row by row as you pull, with a shuttle running through it while refreshing.",
+    "Sadu: clock icons stay light over the dark top band in light mode, the switch is a solid thread when on, and stepped corners are clearer.",
+    "Turning a tab on or off in Settings no longer jumps you to another tab.",
+    "Story images follow the card's corners, and archive sizes read correctly in Arabic."
+   ],
+   "ar": [
+    "السحب للتحديث في السدو: مذخر منسوج يتعبّى صف صف وأنت تسحب، ويمشي عليه المكوك وقت التحديث.",
+    "السدو: أيقونات الساعة فاتحة فوق الشريط الداكن في الوضع الفاتح، والمفتاح لما يشتغل خيط سادة، والزوايا المدرّجة أوضح.",
+    "تشغيل أو إيقاف تبويبة من الإعدادات ما عاد ينقلك لتبويبة ثانية.",
+    "صور الأخبار تمشي مع زوايا البطاقة، وحجم الأرشيف ينقرا صح بالعربي."
+   ]
+  },
+  {
+   "code": 119,
+   "version": "0.61.0",
+   "date": "2026-12-01",
+   "en": [
+    "New Sadu style, the third look next to Material and Najdi: woven bands, stepped corners and stitched icons, with three thread colorways named after the craft: Goat-hair tent, Camel hair and Raqm.",
+    "Sadu icons and ornaments are stitched on a fine 24×24 grid, and every Najdi icon has a stitched Sadu version.",
+    "Tabs slide like a pager: swipe between them (except Weather), and a tap slides in from the neighbor tab.",
+    "RSSol Local: our own on-device model trained for RSSol, in full and light sizes, plus a GPU path for Mali and Xclipse phones.",
+    "Brief progress shows a per-story count and time left, with a live notification.",
+    "Story updates must stand out from the day's news.",
+    "Markets settings moved to a button on the Markets page.",
+    "The end-of-brief page keeps its own scroll, and lateral puzzles must fit every detail.",
+    "About: Contact us opens an email to support with app and device info."
+   ],
+   "ar": [
+    "طراز السدو الجديد، الثالث بعد ماتيريال والنجدي: أشرطة منسوجة وزوايا مدرّجة وأيقونات مغرّزة، وثلاث تركيبات خيوط بأسماء من الحرفة: بيت الشعر والوبر والرقم.",
+    "أيقونات السدو ونقوشه مغرّزة على شبكة ناعمة 24×24، وكل أيقونة نجدية لها نسخة سدو.",
+    "التبويبات تنزلق: تسحب بينها (إلا الطقس)، والضغط يجيبك من التبويب اللي جنبه.",
+    "رسول المحلي: نموذجنا اللي دربناه على شغل رسول يشتغل على جوالك، بحجم كامل وحجم خفيف، ومعه تشغيل على كرت الشاشة لجوالات Mali وXclipse.",
+    "تقدم الملخص يبين عدد الأخبار والوقت الباقي، مع إشعار مباشر.",
+    "تحديثات الأخبار لازم تتميز عن أخبار اليوم.",
+    "إعدادات الأسواق صارت زر في صفحة الأسهم.",
+    "صفحة نهاية الملخص لها تمرير خاص فيها، والألغاز الجانبية لازم تطابق كل تفصيلة.",
+    "عن التطبيق: \"تواصل معنا\" يفتح إيميل للدعم فيه معلومات التطبيق والجهاز."
+   ]
+  }
+ ]
+}
