@@ -1,0 +1,147 @@
+{
+ "code": 132,
+ "version": "0.64.0",
+ "apk": "RSSol.apk",
+ "sha256": "630ad53bfc020ff803336f9ac6a9ac8a4c6518a9c9ac8e0f1beccc208046b9bf",
+ "size": 45342511,
+ "releases": [
+  {
+   "code": 132,
+   "version": "0.64.0",
+   "date": "2026-12-10",
+   "en": [
+    "News widget: the latest brief in your app style. 2×2 shows the first story you haven't read, 4×2 two stories with how many are left, and 4×4 a list you can scroll. Tap a story to open it in the app or at its source (your pick in the widget settings).",
+    "Calendar widget: today with the Hijri date and what's next. 4×2 lists what's coming, and 4×4 shows the month with the Hijri day under each date and a small mark on busy days. Every event shows where it came from: Daftar, economy, stock, news or occasion. Tap a day, an event or the date to open it.",
+    "Daftar's appointments show in the calendar by themselves when Daftar is installed, and Daftar can show RSSol's events too. Turn either off in the calendar settings.",
+    "New option: sync with the phone calendar. RSSol's events go into an \"RSSol\" calendar so other calendar apps show them. Off by default.",
+    "More occasions: the last ten nights, Tarwiyah, the days of Tashreeq, Ashura and the first ten days of Dhu al-Hijjah. Pick main only or all occasions in the calendar settings."
+   ],
+   "ar": [
+    "ودجت الأخبار: آخر موجز بطراز التطبيق. الـ 2×2 فيه أول خبر ما قريته، والـ 4×2 خبرين وعدد الباقي، والـ 4×4 قائمة تتمرر. اضغط الخبر يفتح في التطبيق أو في مصدره (تختار من إعدادات الودجت).",
+    "ودجت التقويم: اليوم بالهجري والجاي بعده. الـ 4×2 قائمة الجاي، والـ 4×4 الشهر وتحت كل يوم الهجري، وعلامة صغيرة على الأيام اللي فيها شي. كل حدث عليه مصدره: دفتر، اقتصاد، سهم، أخبار أو مناسبة. اضغط اليوم أو الموعد أو التاريخ يفتحه.",
+    "مواعيد دفتر تطلع في التقويم لحالها لو دفتر مثبت، ودفتر يقدر يعرض أحداث رسول بعد. تقدر تطفي أي وحدة من إعدادات التقويم.",
+    "خيار جديد: زامن مع تقويم الجوال. أحداث رسول تنكتب في تقويم \"رسول\" فتطلع في تطبيقات التقويم الثانية. طافي افتراضياً.",
+    "مناسبات أكثر: العشر الأواخر والتروية وأيام التشريق وعاشوراء وعشر ذي الحجة. تختار الأساسية بس أو كلها من إعدادات التقويم."
+   ]
+  },
+  {
+   "code": 131,
+   "version": "0.63.1",
+   "date": "2026-12-09",
+   "en": [
+    "Lists in the tabs no longer stop at the edge and then jump: the edge pull starts right away.",
+    "Hidden-women blur is back to the agreed look: a soft brown blur with a thin gold edge, no mark in the middle.",
+    "Weather widget is tidier: the 2×2 shows the temperature, sky and measures in short lines, and the 4×4 follows the agreed order."
+   ],
+   "ar": [
+    "القوائم في التبويبات ما عادت توقف عند آخرها وبعدين تنط: الشد يبدأ على طول.",
+    "تغبيش النساء رجع مثل ما اتفقنا: تغبيش بني ناعم بحافة ذهبية رفيعة، وبدون علامة بنصه.",
+    "ودجت الطقس صار أرتب: الـ 2×2 فيه الحرارة والجو والمقاييس بسطور قصيرة، والـ 4×4 بالترتيب اللي اتفقنا عليه."
+   ]
+  },
+  {
+   "code": 130,
+   "version": "0.63.0",
+   "date": "2026-12-09",
+   "en": [
+    "Weather widget: in your app style (Najdi, Sadu, glass or Material) and font, from 2×1 to 4×4. Long-press it to pick the place, the measures and their order, transparency and how often it updates.",
+    "Tapping the widget opens the weather tab on its place."
+   ],
+   "ar": [
+    "ودجت الطقس: بطراز التطبيق (نجدي، سدو، زجاج أو ماتيريال) وخطه، من 2×1 لين 4×4. اضغط عليه مطولاً عشان تختار المكان، والمقاييس وترتيبها، والشفافية، وكل كم يتحدث.",
+    "الضغط على الودجت يفتح تبويب الطقس على مكانه."
+   ]
+  },
+  {
+   "code": 129,
+   "version": "0.62.3",
+   "date": "2026-12-09",
+   "en": [
+    "Fewer repeated stories: the same news from two sources or two sections now shows once, with both sources under it.",
+    "A story's time is when it was first published (the earliest of its sources)."
+   ],
+   "ar": [
+    "تكرار الأخبار قل: نفس الخبر من مصدرين أو في قسمين صار يطلع مرة وحدة، ومصادره كلها تحته.",
+    "وقت الخبر صار وقت نشره أول مرة (أقدم مصادره)."
+   ]
+  },
+  {
+   "code": 128,
+   "version": "0.62.2",
+   "date": "2026-12-09",
+   "en": [
+    "The news tab shows when each story was published (minutes or hours ago, or the time).",
+    "Double-tap a story in the news tab to like it (a thumbs-up pops up).",
+    "The daily puzzle now makes you think and is set in your interests; history questions only ask about well-known dates.",
+    "The AMOLED option is hidden in the Glass style (glass needs its own background)."
+   ],
+   "ar": [
+    "تبويب الأخبار صار يبين وقت كل خبر (قبل كم دقيقة أو ساعة، أو الساعة).",
+    "تقدر تعجب بالخبر بضغطتين عليه في تبويب الأخبار، ويطلع إبهام صغير.",
+    "لغز اليوم صار يحتاج تفكير ومن اهتماماتك، وأسئلة التاريخ ما تسأل إلا عن تواريخ مشهورة.",
+    "خيار AMOLED انشال من طراز الزجاج (الزجاج يحتاج خلفيته)."
+   ]
+  },
+  {
+   "code": 127,
+   "version": "0.62.1",
+   "date": "2026-12-09",
+   "en": [
+    "Hiding women in photos now covers her whole body, following her actual outline (an on-phone model finds the person), with smooth edges instead of a generic figure.",
+    "The cover is the photo itself heavily blurred under the style's colour, with a thin edge and a small mark (Sadu diamond or Najdi shurfa) instead of a busy pattern."
+   ],
+   "ar": [
+    "إخفاء النساء في الصور صار يغطي جسمها كامل على شكلها الحقيقي (نموذج على الجوال يحدد الشخص)، بحواف ناعمة بدل الخيال الجاهز.",
+    "الطبقة صارت الصورة نفسها مغبشة بقوة تحت لون الطراز، بحافة رفيعة وعلامة صغيرة (معيّن سدو أو شُرفة نجدية) بدل النقش المزحوم."
+   ]
+  },
+  {
+   "code": 126,
+   "version": "0.62.0",
+   "date": "2026-12-08",
+   "en": [
+    "Glass style (experimental): a sky that changes with the time of day, glass cards and a floating tab bar. Settings › Appearance › Style.",
+    "Updates install by themselves now (you can turn this off in Settings › About).",
+    "New option: get test builds before everyone (Settings › About)."
+   ],
+   "ar": [
+    "طراز الزجاج (تجريبي): سما تتغير مع وقت اليوم، وبطاقات زجاج، وشريط تبويبات عائم. الإعدادات ← المظهر ← الطراز.",
+    "التحديثات صارت تتركب لحالها (تقدر تطفيها من الإعدادات ← عن التطبيق).",
+    "خيار جديد: استقبل النسخ التجريبية قبل الكل (الإعدادات ← عن التطبيق)."
+   ]
+  },
+  {
+   "code": 125,
+   "version": "0.62.0-glass1",
+   "date": "2026-12-03",
+   "en": [
+    "Test build: new Glass style (Settings › Appearance › Style): a sky that changes with the time of day, glass cards and a floating tab bar."
+   ],
+   "ar": [
+    "نسخة تجريبية: طراز الزجاج الجديد (الإعدادات ← المظهر ← الطراز): سما تتغير مع وقت اليوم، وبطاقات زجاج، وشريط تبويبات عائم."
+   ]
+  },
+  {
+   "code": 124,
+   "version": "0.61.5",
+   "date": "2026-12-01",
+   "en": [
+    "Reels: the blurred background behind wide photos now matches the shared image: smoother, with a longer fade from the photo."
+   ],
+   "ar": [
+    "الريلز: الخلفية المغبشة خلف الصور العرضية صارت مثل صورة المشاركة: أنعم، والصورة تذوب فيها بتدرج أطول."
+   ]
+  },
+  {
+   "code": 123,
+   "version": "0.61.4",
+   "date": "2026-12-01",
+   "en": [
+    "Reels: a strip of the next story's photo no longer shows at the bottom of the screen."
+   ],
+   "ar": [
+    "الريلز: ما عاد يطلع شريط من صورة الخبر اللي بعده تحت الشاشة."
+   ]
+  }
+ ]
+}
