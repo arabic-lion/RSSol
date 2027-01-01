@@ -1,0 +1,187 @@
+{
+ "code": 141,
+ "version": "0.70.1",
+ "apk": "RSSol.apk",
+ "sha256": "d90dc89b6aab69beef570addf4368d8a3d6303d2c33f7d3e0b15ba4ce9b6e058",
+ "size": 45462916,
+ "releases": [
+  {
+   "code": 141,
+   "version": "0.70.1",
+   "date": "2026-12-31",
+   "en": [
+    "The weather page is reorganised: the temperature and what the rain will do come first, then the next 48 hours, the coming days and the details",
+    "Tap the place name at the top to switch between your places. Save and share sit next to it, and the rest is under «More»",
+    "The coming days show a bar for each day's range, and the details show the four that matter, with «More details» for the rest",
+    "The Wasm card is now one line that you can hide"
+   ],
+   "ar": [
+    "صفحة الطقس صارت أرتب: الحرارة ووش بيصير بالمطر أول، وبعدها الـ48 ساعة والأيام الجاية والتفاصيل",
+    "اضغط اسم المكان فوق وتنقّل بين أماكنك. الحفظ والمشاركة جنبه، والباقي تحت «المزيد»",
+    "الأيام الجاية صار لكل يوم شريط يبين مداه، والتفاصيل تبين أهم 4، و«تفاصيل أكثر» للباقي",
+    "بطاقة وسم صارت سطر واحد وتقدر تخفيها"
+   ]
+  },
+  {
+   "code": 140,
+   "version": "0.70.0",
+   "date": "2026-12-30",
+   "en": [
+    "Weather is now a simple page: now, the next hours and the coming days for your location and your saved places",
+    "The map, radar, spring patches, valleys and rawdhat moved to Wasm, our weather app. The new «Open the map in Wasm» button opens it on the same place, or takes you to download it",
+    "«Move your places to Wasm»: your saved places and rawdhat move to Wasm in one tap",
+    "The old map stays for a short while under «Old map»",
+    "What's new now looks like our other apps"
+   ],
+   "ar": [
+    "الطقس صار صفحة بسيطة: الجو الحين والساعات الجاية والأيام لموقعك وأماكنك المحفوظة",
+    "الخريطة والرادار وبقع الربيع والأودية والروضات انتقلت لـ«وسم»، تطبيق الطقس منّا. وزر «افتح الخريطة في وسم» يفتحه على نفس المكان، أو يوديك تنزّله",
+    "زر «انقل أماكنك لوسم»: أماكنك المحفوظة وروضاتك تنتقل لوسم بضغطة",
+    "الخريطة القديمة باقية فترة بسيطة من زر «الخريطة القديمة»",
+    "نافذة «وش الجديد» صارت مثل باقي تطبيقاتنا"
+   ]
+  },
+  {
+   "code": 139,
+   "version": "0.69.0",
+   "date": "2026-12-30",
+   "en": [
+    "Spring patches anywhere in the Kingdom, not just named rawdhat: green is spring and orange is a new crop on a farm, from Sentinel-2 at 20 m and updated daily",
+    "New Spring button in the search bar: shows the spring patches alone, with a season bar where you can play the spring week by week since November, with the rain marked on it",
+    "Rawdah card: the chart is replaced by a season bar with the rain days, tap any point to see that day's photo",
+    "Spring patches update with a small daily download instead of the whole file"
+   ],
+   "ar": [
+    "بقع الربيع في كل المملكة، مب بس الروض المسماة: الأخضر ربيع والبرتقالي زرع جديد في مزرعة، من القمر الصناعي Sentinel-2 بدقة 20 متر ويتحدث كل يوم",
+    "زر «الربيع» الجديد في شريط البحث: يعرض بقع الربيع لحالها، وتحته شريط الموسم تشغّل فيه الربيع أسبوع بأسبوع من نوفمبر، وعليه أيام المطر",
+    "بطاقة الروضة: بدل الرسم صار شريط الموسم مع أيام المطر، واضغط أي نقطة تشوف صورة يومها",
+    "بقع الربيع تتحدث بتنزيل صغير كل يوم بدل الملف كامل"
+   ]
+  },
+  {
+   "code": 138,
+   "version": "0.68.0",
+   "date": "2026-12-28",
+   "en": [
+    "Daily fact: like or dislike it, and optionally say why. The next facts follow your taste",
+    "Puzzle of the day is gone",
+    "Weather map: streets and their names over the satellite photo, so you can find the nearest road to any place (turn off from Layers)",
+    "Najdi style: Hijri date picker and time picker, and messages in the Najdi style",
+    "Style shades renamed to Clay, Acacia, Fronds and Sky"
+   ],
+   "ar": [
+    "معلومة اليوم: عجبتك أو ما عجبتك، وقل ليش لو تبي. المعلومات الجاية بتمشي على ذوقك",
+    "شلنا لغز اليوم",
+    "خريطة الطقس: الشوارع وأسماؤها فوق صور القمر الصناعي، عشان تعرف أقرب شارع لأي مكان (تطفيها من الطبقات)",
+    "الطراز النجدي: منتقي التاريخ الهجري والوقت، والرسائل على الطراز",
+    "أسماء الدرجات صارت: طين، سمر، سعف، سماء"
+   ]
+  },
+  {
+   "code": 137,
+   "version": "0.67.1",
+   "date": "2026-12-16",
+   "en": [
+    "All motion now follows one standard: it starts right away, settles without bouncing, and takes as long as the move needs (switches and options are faster)",
+    "Swipe back: when you let go, the page carries on at your finger's speed instead of pausing",
+    "Weather sheets and the map pin no longer bounce"
+   ],
+   "ar": [
+    "الحركة كلها صارت على معيار واحد: تبدأ على طول، وتهدى بدون ما ترتد، ومدتها على قد الحركة (المفاتيح والخيارات صارت أسرع)",
+    "السحب للرجوع: لما تفلت، الصفحة تكمل بسرعة إصبعك بدل ما توقف لحظة",
+    "نوافذ الطقس ودبوس الخريطة ما عادت ترتد"
+   ]
+  },
+  {
+   "code": 136,
+   "version": "0.67.0",
+   "date": "2026-12-15",
+   "en": [
+    "Najdi style: dialogs, bottom sheets, checkboxes, radio buttons, menus and progress bars are all Najdi now.",
+    "The bottom tab bar takes the page color itself, while the top bar stays raised above the page.",
+    "Pure black: the top bar is slightly tinted so the page has depth, with the shurfa beneath it in the same color.",
+    "Back gestures use Android's new predictive back.",
+    "The weather search field has the Najdi caret."
+   ],
+   "ar": [
+    "الطراز النجدي: النوافذ والأوراق السفلية ومربعات الاختيار وأزرار الاختيار والقوائم وأشرطة التقدم كلها صارت نجدية.",
+    "شريط التبويبات السفلي صار بلون الصفحة نفسها، والشريط العلوي يظل بارز فوقها.",
+    "الأسود الصافي: الشريط العلوي ملوّن شوي عشان يعطي الصفحة عمق، والشُرَف تحته بنفس لونه.",
+    "الرجوع بالسحب صار بحركة أندرويد الجديدة.",
+    "خانة البحث في الطقس بالمؤشر النجدي."
+   ]
+  },
+  {
+   "code": 135,
+   "version": "0.66.0",
+   "date": "2026-12-15",
+   "en": [
+    "Spring map: zoom in and each rawdah shows its real satellite photo inside its outline, and the outline color is its spring level.",
+    "Drag along a rawdah's spring line, or press play, and its photo on the map changes from the start of the season until today (it loops). Share makes a short clip of its spring.",
+    "A new spring button in the search bar opens “Rawdhat in spring”: sort by most spring or nearest, with a spring-percentage slider and a region filter.",
+    "The rawdah card has “Open in maps” (OsmAnd or any maps app) and “Search for it”, instead of the news and clips lists.",
+    "New option under the rawdhat layer: download the whole season's spring photos to see them in the desert with no signal."
+   ],
+   "ar": [
+    "خريطة الربيع: قرّب وتطلع صورة القمر الصناعي الحقيقية لكل روضة داخل حدودها، ولون الحد درجة ربيعها.",
+    "اسحب على خط ربيع الروضة أو اضغط تشغيل، وتتغير صورتها على الخريطة من أول الموسم لين اليوم (وينعاد لما يخلص). وزر «شارك» يسوي مقطع قصير لربيعها.",
+    "زر الربيع الجديد في شريط البحث يفتح «الروض المربعة»: رتّبها بالأكثر ربيع أو الأقرب، مع سلايدر نسبة الربيع وفلتر المنطقة.",
+    "بطاقة الروضة فيها «افتح في الخرايط» (أوسماند أو أي تطبيق خرايط) و«ابحث عنها»، بدل قوائم الأخبار والمقاطع.",
+    "خيار جديد تحت طبقة الروض: نزّل صور الربيع للموسم كامل وشوفها بالبر بدون شبكة."
+   ]
+  },
+  {
+   "code": 134,
+   "version": "0.65.0",
+   "date": "2026-12-15",
+   "en": [
+    "Green rawdhat from the satellite: the rawdhat layer is now colored by how green each rawdah really is (Copernicus Sentinel-2, updated daily), not a guess from rain.",
+    "Tap a rawdah for the share of it that turned green, a line of its greenness this season, and a real color satellite photo with its outline.",
+    "My Places has a new “Green rawdhat” list: nearest first, with a region filter.",
+    "Weather widget: wind, humidity and feels-like are bigger and fill the space next to the temperature.",
+    "Widget settings: text is visible with AMOLED, and the details can be reordered by dragging again."
+   ],
+   "ar": [
+    "الروض الخضرا من القمر الصناعي: طبقة الروض صارت تتلون بخضرة كل روضة الحقيقية (صور Sentinel-2 من Copernicus، تتحدث كل يوم)، بدل التخمين من المطر.",
+    "اضغط على روضة وتطلع لك نسبة اللي خضر منها، وخط خضرتها هالموسم، وصورة ملونة حقيقية من القمر الصناعي بحدودها.",
+    "في أماكني قائمة جديدة «الروض الخضرا»: الأقرب أول، وتقدر تفلترها بالمنطقة.",
+    "ودجت الطقس: الرياح والرطوبة والمحسوسة صارت أكبر وتملا المساحة اللي جنب الحرارة.",
+    "إعدادات الودجت: الخط صار يبان مع AMOLED، وترتيب المقاييس بالسحب رجع يشتغل."
+   ]
+  },
+  {
+   "code": 133,
+   "version": "0.64.1",
+   "date": "2026-12-14",
+   "en": [
+    "Placing a widget opens its settings right away. Going back keeps the defaults.",
+    "Widgets fit their real size on every launcher (Samsung included): each size gets its own drawing, so text stays readable and the widget changes as you resize it.",
+    "Weather widget: hours no longer repeat (\"4 PM\" twice), a taller 4×2 shows the hours as columns instead of an empty middle, and short 4×4 or 2×1 sizes keep a readable font."
+   ],
+   "ar": [
+    "لما تحط ودجت تفتح إعداداته على طول، ولو رجعت بدون حفظ يبقى بالإعدادات الافتراضية.",
+    "الودجتات تتطابق مع مقاسها الحقيقي في كل الواجهات (ومنها سامسونج): كل مقاس له رسمته، فالخط يبقى مقروء والودجت يتغير معك وانت تكبره أو تصغره.",
+    "ودجت الطقس: الساعات ما تتكرر (كانت \"4م\" تطلع مرتين)، والـ 4×2 الطويل يعرض الساعات أعمدة بدل الفراغ اللي بالنص، والمقاسات القصيرة يبقى خطها مقروء."
+   ]
+  },
+  {
+   "code": 132,
+   "version": "0.64.0",
+   "date": "2026-12-10",
+   "en": [
+    "News widget: the latest brief in your app style. 2×2 shows the first story you haven't read, 4×2 two stories with how many are left, and 4×4 a list you can scroll. Tap a story to open it in the app or at its source (your pick in the widget settings).",
+    "Calendar widget: today with the Hijri date and what's next. 4×2 lists what's coming, and 4×4 shows the month with the Hijri day under each date and a small mark on busy days. Every event shows where it came from: Daftar, economy, stock, news or occasion. Tap a day, an event or the date to open it.",
+    "Daftar's appointments show in the calendar by themselves when Daftar is installed, and Daftar can show RSSol's events too. Turn either off in the calendar settings.",
+    "New option: sync with the phone calendar. RSSol's events go into an \"RSSol\" calendar so other calendar apps show them. Off by default.",
+    "More occasions: the last ten nights, Tarwiyah, the days of Tashreeq, Ashura and the first ten days of Dhu al-Hijjah. Pick main only or all occasions in the calendar settings."
+   ],
+   "ar": [
+    "ودجت الأخبار: آخر موجز بطراز التطبيق. الـ 2×2 فيه أول خبر ما قريته، والـ 4×2 خبرين وعدد الباقي، والـ 4×4 قائمة تتمرر. اضغط الخبر يفتح في التطبيق أو في مصدره (تختار من إعدادات الودجت).",
+    "ودجت التقويم: اليوم بالهجري والجاي بعده. الـ 4×2 قائمة الجاي، والـ 4×4 الشهر وتحت كل يوم الهجري، وعلامة صغيرة على الأيام اللي فيها شي. كل حدث عليه مصدره: دفتر، اقتصاد، سهم، أخبار أو مناسبة. اضغط اليوم أو الموعد أو التاريخ يفتحه.",
+    "مواعيد دفتر تطلع في التقويم لحالها لو دفتر مثبت، ودفتر يقدر يعرض أحداث رسول بعد. تقدر تطفي أي وحدة من إعدادات التقويم.",
+    "خيار جديد: زامن مع تقويم الجوال. أحداث رسول تنكتب في تقويم \"رسول\" فتطلع في تطبيقات التقويم الثانية. طافي افتراضياً.",
+    "مناسبات أكثر: العشر الأواخر والتروية وأيام التشريق وعاشوراء وعشر ذي الحجة. تختار الأساسية بس أو كلها من إعدادات التقويم."
+   ]
+  }
+ ]
+}
